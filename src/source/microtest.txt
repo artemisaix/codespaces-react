@@ -1,0 +1,4270 @@
+
+
+
+
+--- MICROTESTS REALES DURANTE LA MATERIA ---
+
+
+
+¿Qué relación existe entre Inteligencia Artificial (IA) y Machine Learning (ML)?:
+
+Pregunta 1Respuesta
+
+a.
+
+Son disciplinas independientes.
+
+b.
+
+La IA es una rama específica dentro de ML.
+
+c.
+
+ML es una rama específica dentro de la IA.
+
+d.
+
+Son disciplinas que se encuentran al mismo nivel de abstracción.
+
+Retroalimentación
+
+El Machine Learning o Aprendizaje automático, es una disciplina específica dentro del área de Inteligencia Artficial, que además incluye otras como PLN o Sistemas de recomendación.
+
+Pregunta 2
+
+Correcta
+
+Puntúa 2.00 sobre 2.00
+
+Señalar con bandera la pregunta
+
+Texto de la pregunta
+
+La minería de datos se nutre de las técnicas de Aprendizaje Automático para:
+
+Pregunta 2Respuesta
+
+a.
+
+Descubrir y describir patrones.
+
+b.
+
+Comprimir datos.
+
+c.
+
+Almacenar grandes cantidades de información.
+
+d.
+
+Obtener conocimiento de pequeñas cantidades de datos.
+
+Retroalimentación
+
+La inferencia de conocimiento a través del descubrimiento de patrones sobre grandes cantidades de datos, es el principal cometido de la minería.
+
+Pregunta 3
+
+Correcta
+
+Puntúa 2.00 sobre 2.00
+
+Señalar con bandera la pregunta
+
+Texto de la pregunta
+
+¿Qué es de vital necesidad para poder experimentar con técnicas de Aprendizaje Automático?:
+
+Pregunta 3Respuesta
+
+a.
+
+Modelos de inteligencia artificial adecuados.
+
+b.
+
+Un entorno de ejecución que permita correr los modelos.
+
+c.
+
+Un conjunto de datos útil y completo.
+
+d.
+
+Todas son válidas.
+
+Retroalimentación
+
+El aprendizaje automático necesita modelos específicos, entornos adecuados donde ejecutarlos y datos para la experimentación.
+
+Pregunta 4
+
+Correcta
+
+Puntúa 2.00 sobre 2.00
+
+Señalar con bandera la pregunta
+
+Texto de la pregunta
+
+Con respecto a las métricas para la evaluación de los modelos de IA:
+
+Pregunta 4Respuesta
+
+a.
+
+Son universales y valen tanto para técnicas de regresión como de clasificación.
+
+b.
+
+Cada tipología de problemas comprende una serie de métricas específicas.
+
+c.
+
+Las métricas solo son necesarias para problemas de regresión.
+
+d.
+
+Las métricas solo son necesarias para problemas de clasificación.
+
+Retroalimentación
+
+Cada métrica específica, evalúa la capacidad de nuestro modelo de Inteligencia Artificial de forma bien diferenciada: unas para regresión, otras para clasificación.
+
+Pregunta 5
+
+Correcta
+
+Puntúa 2.00 sobre 2.00
+
+Señalar con bandera la pregunta
+
+Texto de la pregunta
+
+La importancia de los datos para las técnicas de IA estriba en:
+
+Pregunta 5Respuesta
+
+a.
+
+Disponer de un conjunto útil y completo.
+
+b.
+
+Disponer de un conjunto actualizado.
+
+c.
+
+Seleccionar técnicas de IA y métricas adecuadas acordes a los datos.
+
+d.
+
+Todas las anteriores son válidas.
+
+Retroalimentación
+
+Un conjunto de datos útil y completo, así como las técnicas y métricas adecuadas, son fundamentales para la experimentación con modelos de IA.
+
+
+
+----
+
+Pregunta 1
+
+Correcta
+
+Puntúa 2.00 sobre 2.00
+
+Señalar con bandera la pregunta
+
+Texto de la pregunta
+
+En el aprendizaje supervisado se realizan predicciones de datos a partir de valores:
+
+Pregunta 1Respuesta
+
+a.
+
+Conocidos.
+
+b.
+
+Desconocidos.
+
+c.
+
+Indiferente.
+
+d.
+
+En el aprendizaje supervisado no se realizan predicciones, se descubren patrones.
+
+Retroalimentación
+
+En el aprendizaje supervisado predecimos datos a partir de valores conocidos.
+
+Pregunta 2
+
+Correcta
+
+Puntúa 2.00 sobre 2.00
+
+Señalar con bandera la pregunta
+
+Texto de la pregunta
+
+En el aprendizaje no supervisado se descubren patrones de datos a partir de valores:
+
+Pregunta 2Respuesta
+
+a.
+
+Conocidos.
+
+b.
+
+Desconocidos.
+
+c.
+
+Indiferente.
+
+d.
+
+En el aprendizaje no supervisado no se descubren patrones, se realizan predicciones.
+
+Retroalimentación
+
+En el aprendizaje no supervisado predecimos patrones desconocidos en los datos.
+
+Pregunta 3
+
+Correcta
+
+Puntúa 2.00 sobre 2.00
+
+Señalar con bandera la pregunta
+
+Texto de la pregunta
+
+Los modelos de regresión:
+
+Pregunta 3Respuesta
+
+a.
+
+Predicen un valor de una variable categórica.
+
+b.
+
+Predicen un valor de una variable numérica continua.
+
+c.
+
+Descubren patrones ocultos en los datos.
+
+d.
+
+Pueden predecir independientemente valores numéricos continuos o categorías de los datos.
+
+Retroalimentación
+
+Los modelos de regresión predicen un valor para una variable numérica continua, como, por ejemplo, una cuantía monetaria.
+
+Pregunta 4
+
+Correcta
+
+Puntúa 2.00 sobre 2.00
+
+Señalar con bandera la pregunta
+
+Texto de la pregunta
+
+Las técnicas de agrupación como el algoritmo K-means permiten resolver problemas:
+
+Pregunta 4Respuesta
+
+a.
+
+De aprendizaje supervisado.
+
+b.
+
+De regresión y de clasificación.
+
+c.
+
+De aprendizaje supervisado y de aprendizaje no supervisado.
+
+d.
+
+De aprendizaje no supervisado.
+
+Retroalimentación
+
+K-means es una técnica de agrupación que permite descubrir patrones ocultos en los datos, por lo que estamos ante problemas de aprendizaje no supervisado.
+
+Pregunta 5
+
+Correcta
+
+Puntúa 2.00 sobre 2.00
+
+Señalar con bandera la pregunta
+
+Texto de la pregunta
+
+Regresión, Clasificación, Agrupamiento y Detección de anomalías son:
+
+Pregunta 5Respuesta
+
+a.
+
+Técnicas de aprendizaje automático.
+
+b.
+
+Técnicas de aprendizaje automático supervisado.
+
+c.
+
+Técnicas de aprendizaje automático no supervisado.
+
+d.
+
+Métricas de evaluación para modelos de Inteligencia Artificial.
+
+Retroalimentación
+
+Regresión, Clasificación, Agrupamiento y Detección de anomalías son técnicas de aprendizaje supervisado las dos primeras, y no supervisado las dos últimas.
+
+---
+
+Pregunta 1
+
+Correcta
+
+Puntúa 2.00 sobre 2.00
+
+Señalar con bandera la pregunta
+
+Texto de la pregunta
+
+En el proceso de generación de conocimiento, la minería de datos:
+
+Pregunta 1Respuesta
+
+a.
+
+Ocurre después de la transformación y limpieza de los mismos.
+
+b.
+
+Precede a la transformación y limpieza de los mismos.
+
+c.
+
+Es el primer paso del proceso.
+
+d.
+
+La minería de datos no está incluida en dicho proceso.
+
+Retroalimentación
+
+Para la correcta realización de las actividades de minería de datos es necesaria una gestión previa en cuanto a limpieza y transformación del conjunto de datos.
+
+Pregunta 2
+
+Correcta
+
+Puntúa 2.00 sobre 2.00
+
+Señalar con bandera la pregunta
+
+Texto de la pregunta
+
+En el proceso de generación de conocimiento, la interpretación y evaluación de los datos:
+
+Pregunta 2Respuesta
+
+a.
+
+Ocurre después de las acciones de minería de datos.
+
+b.
+
+Precede a las acciones de minería de datos.
+
+c.
+
+Es el primer paso del proceso.
+
+d.
+
+La interpretación y evaluación de datos no está incluida en dicho proceso.
+
+Retroalimentación
+
+La inferencia de conocimiento a través del descubrimiento de patrones sobre grandes cantidades de datos, es el principal cometido de la minería.
+
+Pregunta 3
+
+Correcta
+
+Puntúa 2.00 sobre 2.00
+
+Señalar con bandera la pregunta
+
+Texto de la pregunta
+
+En el proceso de generación de conocimiento, la valoración de la calidad de los datos recogidos de las fuentes externas:
+
+Pregunta 3Respuesta
+
+a.
+
+Ocurre después de recogida de los datos.
+
+b.
+
+Ocurre después de la integración de los datos en el Data Warehouse.
+
+c.
+
+Es el primer paso del proceso.
+
+d.
+
+La valoración de la calidad de los datos recogidos de las fuentes externas no está incluida en dicho proceso.
+
+Retroalimentación
+
+La valoración de la calidad de los datos recogidos de las fuentes externas, no es un paso recogido en el proceso de Descubrimiento de conocimiento en datos.
+
+Pregunta 4
+
+Correcta
+
+Puntúa 2.00 sobre 2.00
+
+Señalar con bandera la pregunta
+
+Texto de la pregunta
+
+¿En qué fase del proceso KDD entran los criterios de éxito o métricas específicas para los modelos de IA?:
+
+Pregunta 4Respuesta
+
+a.
+
+Integración de datos.
+
+b.
+
+Evaluación de resultados.
+
+c.
+
+Minería de datos.
+
+d.
+
+Preprocesamiento y transformación de los datos.
+
+Retroalimentación
+
+Las métricas son las herramientas específicas para poder evaluar los resultados y capacidades de nuestros modelos de IA.
+
+Pregunta 5
+
+Correcta
+
+Puntúa 2.00 sobre 2.00
+
+Señalar con bandera la pregunta
+
+Texto de la pregunta
+
+En un caso real, si queremos predecir la cantidad de personal de caja para una hora determinada en una entidad bancaria haciendo uso de un proceso de descubrimiento de conocimiento KDD, ¿cuál de las siguientes fases no estaría incluida en dicho proceso?:
+
+Pregunta 5Respuesta
+
+a.
+
+Recopilación de histórico de personas en caja por días.
+
+b.
+
+Integración de datos históricos en un almacén o Data Warehouse.
+
+c.
+
+Predicción del número de cajeros a contratar para un período determinado.
+
+d.
+
+Todas podrían formar parte de un proceso KDD.
+
+Retroalimentación
+
+La recopilación de histórico sería la primera fase, la integración en Data Warehouse, la segunda, y la inferencia del número de cajeros la interpretación de los resultados obtenidos, o última fase.
+
+--
+
+Pregunta 1
+
+Correcta
+
+Puntúa 2.00 sobre 2.00
+
+Señalar con bandera la pregunta
+
+Texto de la pregunta
+
+¿Se pueden incluir celdas de código y celdas de texto en Jupyter?:
+
+Pregunta 1Respuesta
+
+a.
+
+Sí, siempre.
+
+b.
+
+No.
+
+c.
+
+Únicamente en trabajos de Inteligencia Artificial.
+
+d.
+
+Las celdas de texto no están permitidas en Jupyter notebook.
+
+Retroalimentación
+
+El entorno de Jupyter notebook permite tanto celdas de escritura de código como celdas con contenido texto.
+
+Pregunta 2
+
+Correcta
+
+Puntúa 2.00 sobre 2.00
+
+Señalar con bandera la pregunta
+
+Texto de la pregunta
+
+Un fichero de salida generado por Jupyter notebook se puede ejecutar:
+
+Pregunta 2Respuesta
+
+a.
+
+Tanto en nuestro entorno Jupyter notebook local como en cualquier intérprete de Python.
+
+b.
+
+Únicamente en entornos Jupyter notebook.
+
+c.
+
+Únicamente en intérpretes Python.
+
+d.
+
+Jupyter no genera ficheros de salida, únicamente permite una sesión interactiva sobre Python.
+
+Retroalimentación
+
+Los ficheros de salida para Jupyter notebook tienen una extensión específica (IPNYB) para que sean ejecutados únicamente en entornos Jupyter.
+
+Pregunta 3
+
+Correcta
+
+Puntúa 2.00 sobre 2.00
+
+Señalar con bandera la pregunta
+
+Texto de la pregunta
+
+¿Se pueden importar librerías de inteligencia artificial en Jupyter notebook?:
+
+Pregunta 3Respuesta
+
+a.
+
+Sí, siempre, sin necesidad de instalaciones adicionales.
+
+b.
+
+No, únicamente las básicas como numpy o pandas.
+
+c.
+
+Sí, pero añadiendo las necesarias cuando no están incluidas en el entorno Python por defecto, mediante la sentencia pip install.
+
+d.
+
+Ninguna es correcta.
+
+Retroalimentación
+
+Jupyter notebook permite la instalación de librerías Python estándar bajo demanda.
+
+Pregunta 4
+
+Correcta
+
+Puntúa 2.00 sobre 2.00
+
+Señalar con bandera la pregunta
+
+Texto de la pregunta
+
+Si se necesita cargar en Jupyter Notebook un dataset disponible en Internet podemos:
+
+Pregunta 4Respuesta
+
+a.
+
+Bajarlo a nuestro sistema de archivos y cargarlo con alguna función de pandas como read.
+
+b.
+
+Cargarlo directamente desde su URL recogida mediante el método get de la librería requests.
+
+c.
+
+Abrirlo desde una unidad en la nube previamente montada en nuestro entorno Jupyter notebook.
+
+d.
+
+Todas las anteriores son válidas.
+
+Retroalimentación
+
+Tanto la carga local como a través de URL y montado desde la nube son opciones válidas para carga de datasets en Jupyter Notebook.
+
+Pregunta 5
+
+Correcta
+
+Puntúa 2.00 sobre 2.00
+
+Señalar con bandera la pregunta
+
+Texto de la pregunta
+
+La ejecución de código Python en Jupyter notebook puede realizarse:
+
+Pregunta 5Respuesta
+
+a.
+
+Únicamente celda de código a celda de código.
+
+b.
+
+Únicamente todas las celdas de código desde el inicio al final.
+
+c.
+
+Tanto celda a celda como todas las celdas desde un punto.
+
+d.
+
+Todas las anteriores son falsas.
+
+Retroalimentación
+
+La ejecución de código Python en Jupyter notebook puede circunscribirse tanto a una celda determinada como a un conjunto, que puede ser la totalidad del cuaderno, desde un punto determinado.
+
+--
+
+Pregunta 1
+
+Correcta
+
+Puntúa 2.00 sobre 2.00
+
+Señalar con bandera la pregunta
+
+Texto de la pregunta
+
+Numpy y Scipy son librerías de:
+
+Pregunta 1Respuesta
+
+a.
+
+Cálculo científico sobre las que se apoyan librerías de Aprendizaje Automático.
+
+b.
+
+Aprendizaje automático en su totalidad.
+
+c.
+
+Redes neuronales.
+
+d.
+
+Ninguna de las anteriores.
+
+Retroalimentación
+
+Son librerías de cálculo científico, bases para otras librerías de aprendizaje automático.
+
+Pregunta 2
+
+Correcta
+
+Puntúa 2.00 sobre 2.00
+
+Señalar con bandera la pregunta
+
+Texto de la pregunta
+
+Keras es una librería de redes neuronales que, apoyada en otras librerías, permite el manejo de arrays o matrices multidimensionales:
+
+Pregunta 2Respuesta
+
+a.
+
+Verdadero.
+
+b.
+
+Falso.
+
+c.
+
+Keras no es una librería de redes neuronales.
+
+d.
+
+Keras únicamente permite el manejo de arrays unidimensionales.
+
+Retroalimentación
+
+Keras es una librería especializada en la creación de arquitecturas de redes neuronales, que a su vez se apoya en otras como NumPy para manejo de matrices multidimensionales.
+
+Pregunta 3
+
+Correcta
+
+Puntúa 2.00 sobre 2.00
+
+Señalar con bandera la pregunta
+
+Texto de la pregunta
+
+Scikit Learn permite:
+
+Pregunta 3Respuesta
+
+a.
+
+Manejo de estructuras de datos de otras librerías de cálculo científico como Numpy o Scipy.
+
+b.
+
+Creación de modelos de aprendizaje automático.
+
+c.
+
+Gestión de las diferentes métricas de evaluación de resultados.
+
+d.
+
+Todas las anteriores son ciertas.
+
+Retroalimentación
+
+Scikit Learn permite la creación de modelos de aprendizaje automático, la gestión de métricas de evaluación y el manejo de estructuras de Numpy o Scipy.
+
+Pregunta 4
+
+Correcta
+
+Puntúa 2.00 sobre 2.00
+
+Señalar con bandera la pregunta
+
+Texto de la pregunta
+
+Queremos crear una red neuronal convolucional y mostrar sus resultados de entrenamiento y evaluación de forma gráfica, necesitamos incluir:
+
+Pregunta 4Respuesta
+
+a.
+
+Solo Keras.
+
+b.
+
+Keras y Seaborn.
+
+c.
+
+Keras, Scikit learn y Seaborn.
+
+d.
+
+Ninguna de las anteriores.
+
+Retroalimentación
+
+Para poder experimentar con una red neuronal convolucional, necesitamos Keras (red neuronal), Scikit learn (métricas de evaluación), Seaborn (soporte gráfico), Numpy (arrays multidimensionales) y Tensor flow (operaciones convolucionales).
+
+Pregunta 5
+
+Correcta
+
+Puntúa 2.00 sobre 2.00
+
+Señalar con bandera la pregunta
+
+Texto de la pregunta
+
+Matplotlib y Seaborn son librerías:
+
+Pregunta 5Respuesta
+
+a.
+
+Para cálculo científico.
+
+b.
+
+Para creación de redes neuronales.
+
+c.
+
+Para gestión de métricas de evaluación.
+
+d.
+
+Ninguna de las anteriores.
+
+Retroalimentación
+
+Son librerías de soporte gráfico.
+
+--
+
+Pregunta 1
+
+Correcta
+
+Puntúa 2.00 sobre 2.00
+
+Señalar con bandera la pregunta
+
+Texto de la pregunta
+
+Kaggle es una plataforma:
+
+Pregunta 1Respuesta
+
+a.
+
+De aprendizaje automático colaborativo que incluye datasets.
+
+b.
+
+Gran repositorio de datasets en formato sistemas de ficheros.
+
+c.
+
+Framework para edición de programas en Python.
+
+d.
+
+De librerías de aprendizaje automático.
+
+Retroalimentación
+
+Plataforma de aprendizaje automático, en formato repositorio de proyectos que incluye datasets y código de proyectos asociados a los mismos.
+
+Pregunta 2
+
+Correcta
+
+Puntúa 2.00 sobre 2.00
+
+Señalar con bandera la pregunta
+
+Texto de la pregunta
+
+Google posee una plataforma específica para:
+
+Pregunta 2Respuesta
+
+a.
+
+Búsqueda de datasets de pago únicamente.
+
+b.
+
+De aprendizaje automático, en formato repositorio de proyectos que incluye datasets y código de proyectos asociados a los mismos.
+
+c.
+
+Búsqueda de datasets abiertos.
+
+d.
+
+Ninguna de las anteriores.
+
+Retroalimentación
+
+Google posee una pasarela específica para búsqueda de datasets.
+
+Pregunta 3
+
+Correcta
+
+Puntúa 2.00 sobre 2.00
+
+Señalar con bandera la pregunta
+
+Texto de la pregunta
+
+¿Quién puede descargar datasets públicos del portal de datos abiertos del Gobierno de España?:
+
+Pregunta 3Respuesta
+
+a.
+
+Únicamente desde el sector académico.
+
+b.
+
+Únicamente desde la Administración pública.
+
+c.
+
+Únicamente usuarios registrados en el portal.
+
+d.
+
+Cualquier usuario, siempre y cuando el dataset sea público.
+
+Retroalimentación
+
+Cualquier usuario puede descargar datasets públicos.
+
+Pregunta 4
+
+Correcta
+
+Puntúa 2.00 sobre 2.00
+
+Señalar con bandera la pregunta
+
+Texto de la pregunta
+
+Mockaroo permite:
+
+Pregunta 4Respuesta
+
+a.
+
+Búsqueda de datos abiertos del Gobierno de España.
+
+b.
+
+Ejecución de programas en Python.
+
+c.
+
+Búsqueda de datasets privados.
+
+d.
+
+Ninguna de las anteriores.
+
+Retroalimentación
+
+Mockaroo es una plataforma para creación de datos sintéticos.
+
+Pregunta 5
+
+Correcta
+
+Puntúa 2.00 sobre 2.00
+
+Señalar con bandera la pregunta
+
+Texto de la pregunta
+
+Queremos buscar un conjunto de datos sobre información del COVID-19 en España, ¿dónde podemos acudir?:
+
+Pregunta 5Respuesta
+
+a.
+
+Kaggle.
+
+b.
+
+Portal de datos abiertos de la OMS.
+
+c.
+
+Portal de datos abiertos del Gobierno de España.
+
+d.
+
+Todas las anteriores.
+
+Retroalimentación
+
+Cualquiera de los portales puede incluir información referente a COVID-19.
+
+--
+Pregunta 1
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+El aprendizaje que podemos experimentar con un árbol de decisión es:
+
+Pregunta 1Respuesta
+
+a.
+Aprendizaje deductivo.
+
+
+b.
+Aprendizaje selectivo.
+
+
+c.
+Aprendizaje inductivo.
+
+
+d.
+Aprendizaje analógico.
+
+Retroalimentación
+Se trata de un tipo de aprendizaje inductivo mediante el cual podemos extraer conclusiones a partir de premisas o reglas formadas en el propio árbol.
+
+Pregunta 2
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+¿Mediante qué operador se establecen las divisiones en un árbol de decisión?:
+
+Pregunta 2Respuesta
+
+a.
+Disyunción.
+
+
+b.
+Conjunción.
+
+
+c.
+Negación lógica.
+
+
+d.
+Ninguna de las anteriores.
+
+Retroalimentación
+En los nodos de decisión del árbol se establecen las sucesivas ramificaciones a partir de la aplicación de un operador OR sobre un atributo determinado.
+
+Pregunta 3
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+¿Cuáles de las siguientes afirmaciones pueden ser consideradas ventajas de la representación del conocimiento mediante árboles de decisión?:
+
+Pregunta 3Respuesta
+
+a.
+Independencia de la distribución de valores.
+
+
+b.
+No se requiere conocimiento previo del dominio del problema.
+
+
+c.
+Facilidad en la interpretación del árbol.
+
+
+d.
+Todas las anteriores.
+
+Retroalimentación
+Todas las afirmaciones (A, B y C) son ventajas que presenta la representación del conocimiento mediante árboles de decisión.
+
+Pregunta 4
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+En un árbol de decisión para un problema de clasificación, las hojas deben ser:
+
+Pregunta 4Respuesta
+
+a.
+Valores numéricos continuos.
+
+
+b.
+Valores categóricos.
+
+
+c.
+Nodos de decisión.
+
+
+d.
+Valores aleatorios.
+
+Retroalimentación
+En un árbol de clasificación, las hojas representan la salida del árbol, quedando esta circunscrita a categorías.
+
+Pregunta 5
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+Supón un problema de predicción del voto en unas elecciones entre cinco candidatos posibles. En base a una serie de características de los votantes como el barrio de residencia, el nivel de estudios y los ingresos mensuales, ¿podríamos hacer uso de un árbol de regresión para generar reglas o premisas que permitan realizar dicha predicción?:
+
+Pregunta 5Respuesta
+
+a.
+Sí.
+
+
+b.
+Sí, pero no necesitaríamos las características de los votantes.
+
+
+c.
+No, ya que un árbol de decisión no permite la generación de reglas.
+
+
+d.
+No, debería de tratarse de un árbol de clasificación.
+
+Retroalimentación
+Se trata de un problema de predicción de una categoría entre cinco posibles, por lo que estaríamos en un problema de clasificación, cuyas reglas o premisas podrían estar perfectamente representadas mediante un árbol de decisión.
+
+
+
+
+--
+Pregunta 1
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+Accuracy, recall, precisión y f1-score son métricas:
+
+Pregunta 1Respuesta
+
+a.
+Para evaluar problemas de clasificación.
+
+
+b.
+Para evaluar problemas de regresión.
+
+
+c.
+Para evaluar problemas de agrupación.
+
+
+d.
+Para evaluar problemas de detección de anomalías.
+
+Retroalimentación
+Son las métricas empleadas para la evaluación de los problemas de clasificación.
+
+Pregunta 2
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+La funcionalidad del umbral en los problemas de clasificación es:
+
+Pregunta 2Respuesta
+
+a.
+Fijar un valor entre 0 y 1 que marque la pertenencia de un elemento a una clase u otra en clasificación binaria.
+
+
+b.
+Fijar un valor entre 0 y 1 que marque la pertenencia de un elemento a una clase u otra en clasificación multiclase.
+
+
+c.
+Fijar la precisión mínima para un conjunto de datos.
+
+
+d.
+Fijar un valor entre 0 y 1 que marque la pertenencia de un elemento a una clase u otra en clasificación binaria o multiclase.
+
+Retroalimentación
+El umbral marca un valor a partir del cual la clasificación de un elemento es considerada para la clase positiva en un problema de clasificación binaria.
+
+Pregunta 3
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+En un clasificador, FP Rate mide exactamente:
+
+Pregunta 3Respuesta
+
+a.
+La capacidad del clasificador para detectar una clase entre instancias de esa misma clase.
+
+
+b.
+El número total de falsos positivos que arroja el clasificador.
+
+
+c.
+La capacidad del clasificador para detectar una clase entre todas las instancias, positivas y negativas, presentes en el modelo.
+
+
+d.
+La capacidad del clasificador para descartar instancias que no pertenecen a una clase, entre instancias de esa misma clase.
+
+Retroalimentación
+FP Rate mide la tasa de falsos positivos sobre el total de instancias en una clase determinada.
+
+Pregunta 4
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+La curva ROC se construye:
+
+Pregunta 4Respuesta
+
+a.
+Sobre la sensibilidad del modelo.
+
+
+b.
+Sobre la especificidad del modelo.
+
+
+c.
+Sobre la exhaustividad del modelo.
+
+
+d.
+Sobre la sensibilidad y especificidad del modelo.
+
+Retroalimentación
+La curva ROC muestra el trazado de TP Rate (sensibilidad) y FP Rate (especificidad) para un modelo determinado sobre diferentes umbrales de clasificación.
+
+Pregunta 5
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+A menor área AUC bajo una curva ROC, tenemos que:
+
+Pregunta 5Respuesta
+
+a.
+El clasificador tendrá un mejor desempeño.
+
+
+b.
+El clasificador tendrá un peor desempeño.
+
+
+c.
+El área bajo la curva no puede medir la capacidad discriminativa de un clasificador.
+
+
+d.
+El clasificador tendrá una alta especificidad y alta sensibilidad.
+
+Retroalimentación
+AUC mide el desempeño a nivel de discriminación de un clasificador determinado, en la forma que, a mayor área bajo la curva y más cercana su medida a 1, mejor será dicho desempeño.
+--
+Pregunta 1
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+¿Qué tipología de aprendizaje proponen los modelos de ensemble?:
+
+Pregunta 1Respuesta
+
+a.
+Aprendizaje por refuerzo.
+
+
+b.
+Aprendizaje supervisado.
+
+
+c.
+Aprendizaje no supervisado.
+
+
+d.
+Aprendizaje integrado.
+
+Retroalimentación
+Los métodos de ensemble presentan el paradigma de Aprendizaje integrado, mediante la unión de diferentes modelos de Aprendizaje Automático.
+
+Pregunta 2
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+Los métodos de Stacking:
+
+Pregunta 2Respuesta
+
+a.
+Proponen la ejecución de varios algoritmos diferentes en paralelo.
+
+
+b.
+Proponen la ejecución de varios algoritmos diferentes de forma secuencial.
+
+
+c.
+Proponen la ejecución de varios algoritmos iguales en paralelo.
+
+
+d.
+Proponen la ejecución de varios algoritmos iguales de forma secuencial.
+
+Retroalimentación
+Los métodos de stacking se basan en la ejecución de varios algoritmos diferentes en paralelo, cuya salida se promedia para calcular una salida única.
+
+Pregunta 3
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+Los métodos de Bagging:
+
+Pregunta 3Respuesta
+
+a.
+Proponen la ejecución de varios algoritmos diferentes en paralelo.
+
+
+b.
+Proponen la ejecución de varios algoritmos diferentes de forma secuencial.
+
+
+c.
+Proponen la ejecución de varios algoritmos iguales en paralelo.
+
+
+d.
+Ninguna de las anteriores.
+
+Retroalimentación
+Los métodos de bagging, se basan en la ejecución de varios algoritmos iguales en paralelo, cuya salida se promedia para calcular una salida única.
+
+Pregunta 4
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+Los métodos de Boosting:
+
+Pregunta 4Respuesta
+
+a.
+Proponen la ejecución de varios algoritmos iguales en paralelo.
+
+
+b.
+Proponen la ejecución de varios algoritmos de forma secuencial priorizando a la salida de cada clasificador intermedio los peores resultados.
+
+
+c.
+Proponen la ejecución de varios algoritmos diferentes en paralelo.
+
+
+d.
+Los métodos de boosting se basan en la ejecución de varios algoritmos de forma secuencial priorizando a la salida de cada clasificador intermedio los peores resultados, de forma iterativa hasta obtener unos resultados óptimos.
+
+Retroalimentación
+Los métodos de boosting se basan en la ejecución de varios algoritmos de forma secuencial priorizando a la salida de cada clasificador intermedio los peores resultados, de forma iterativa hasta obtener unos resultados óptimos.
+
+Pregunta 5
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+Random Forest es un método de ensemble de la categoría:
+
+Pregunta 5Respuesta
+
+a.
+Boosting.
+
+
+b.
+Stacking.
+
+
+c.
+Bagging.
+
+
+d.
+Ninguna de las anteriores.
+
+Retroalimentación
+Random Forest plantea la ejecución de varios árboles en paralelo y combinando sus salidas para producir un resultado único.
+--
+Pregunta 1
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+El algoritmo Apriori puede ser considerado:
+
+Pregunta 1Respuesta
+
+a.
+Una forma de representación del conocimiento.
+
+
+b.
+Un modelo de búsqueda de relaciones en los datos.
+
+
+c.
+Un sistema de generación de reglas.
+
+
+d.
+Todas las anteriores son válidas.
+
+Retroalimentación
+Apriori es un algoritmo de generación de reglas de asociación, un modelo de búsqueda de relaciones en los datos y una tipología de representación del conocimiento.
+
+Pregunta 2
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+¿Qué es un ítem-set?:
+
+Pregunta 2Respuesta
+
+a.
+Un conjunto de pares atributo-valor.
+
+
+b.
+Un conjunto de instancias del dataset.
+
+
+c.
+Un único par atributo-valor.
+
+
+d.
+Ninguna de las anteriores.
+
+Retroalimentación
+Ítem-set es un conjunto de pares atributo-valor, base para la generación de reglas de asociación.
+
+Pregunta 3
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+El algoritmo Apriori tiene tres fases, que son:
+
+Pregunta 3Respuesta
+
+a.
+Generación de ítem-sets, generación de reglas y minería de datos.
+
+
+b.
+Estimación de confianza, generación de reglas y clasificación.
+
+
+c.
+El algoritmo Apriori tiene dos fases.
+
+
+d.
+El algoritmo a priori tiene n fases, en función de la cobertura de ítem-set.
+
+Retroalimentación
+El algoritmo tiene dos fases: generación de ítem-sets y generación de reglas a partir de los conjuntos de pares.
+
+Pregunta 4
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+Al inicio del algoritmo Apriori buscamos que los pares ítem-set cumplan:
+
+Pregunta 4Respuesta
+
+a.
+Un nivel de soporte mínimo.
+
+
+b.
+Un nivel de cobertura mínimo.
+
+
+c.
+Un nivel de confianza mínimo.
+
+
+d.
+Un nivel de confianza máximo.
+
+Retroalimentación
+Los pares ítem-set deben cumplir un nivel de cobertura (número de instancias que cumplen las condiciones marcadas en el ítem-set) mínimo y preestablecido.
+
+Pregunta 5
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+¿Cuál de los siguientes supuestos reales podría ser codificado como un conjunto de reglas de asociación?
+
+Pregunta 5Respuesta
+
+a.
+Relaciones entre artículos de la compra de un consumidor.
+
+
+b.
+Diagnóstico de un coche a través de averías.
+
+
+c.
+Asociaciones entre lugares visitados por turistas en una ciudad.
+
+
+d.
+Todos podrían ser codificados como reglas de asociación.
+
+Retroalimentación
+Todos los supuestos pueden ser modelos con un sistema basado en reglas de asociación.
+--
+Pregunta 1
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+PRISM es un algoritmo de:
+
+Pregunta 1Respuesta
+
+a.
+Recubrimiento secuencial.
+
+
+b.
+Recubrimiento paralelo.
+
+
+c.
+Recubrimiento asociativo.
+
+
+d.
+Recubrimiento atómico.
+
+Retroalimentación
+PRISM es un algoritmo de recubrimiento secuencial, lo que se traduce en una generación de reglas paso a paso hasta cubrir todos los datos.
+
+Pregunta 2
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+PRISM está planteado de forma que pueda resolver:
+
+Pregunta 2Respuesta
+
+a.
+Problemas de clasificación y regresión
+
+
+b.
+Problemas de regresión.
+
+
+c.
+Problemas de aprendizaje no supervisado.
+
+
+d.
+Ninguna de las anteriores.
+
+Retroalimentación
+PRISM está concebido como un modelo de generación de reglas de clasificación, por lo que su finalidad estriba en la resolución de problemas de clasificación.
+
+Pregunta 3
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+¿Qué método utiliza PRISM para seleccionar la mejor restricción?:
+
+Pregunta 3Respuesta
+
+a.
+Se selecciona la mejor restricción en base a la cobertura y en caso de empate se escoge la restricción de mayor soporte.
+
+
+b.
+Se selecciona la mejor restricción en base a la confianza y en caso de empate se escoge la restricción de mayor cobertura.
+
+
+c.
+Se selecciona la mejor restricción en base al soporte y en caso de empate se escoge la restricción de mayor cobertura.
+
+
+d.
+Ninguna de las anteriores.
+
+Retroalimentación
+En caso de empate se selecciona la restricción de mayor cobertura.
+
+Pregunta 4
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+El algoritmo PRISM termina generando una regla cuando:
+
+Pregunta 4Respuesta
+
+a.
+No hay ejemplos positivos cubiertos por la regla.
+
+
+b.
+No hay ejemplos negativos cubiertos por la regla.
+
+
+c.
+La regla tiene un nivel de confianza máximo.
+
+
+d.
+Ninguna de las anteriores.
+
+Retroalimentación
+El algoritmo termina cuando ya no quedan más ejemplos negativos que queden cubiertos por la regla a generar.
+
+Pregunta 5
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+De los siguientes casos de uso, ¿cuáles podrían ser modelados por un sistema de generación de reglas de clasificación como PRISM?:
+
+Pregunta 5Respuesta
+
+a.
+La estimación de la temperatura en grados Celsius del día siguiente.
+
+
+b.
+La predicción del valor de una casa en un barrio específico.
+
+
+c.
+La estimación del salario de un trabajador en base a su currículum vitae.
+
+
+d.
+Ninguno de los anteriores.
+
+Retroalimentación
+Todos los problemas especificados son casos de uso de regresión, y no de clasificación.
+--
+Pregunta 1
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+¿En qué paradigma encuadramos los modelos de clasificación Naive Bayes, SVM y KNN?:
+
+Pregunta 1Respuesta
+
+a.
+Aprendizaje por refuerzo.
+
+
+b.
+Aprendizaje supervisado.
+
+
+c.
+Aprendizaje no supervisado.
+
+
+d.
+Aprendizaje integrado.
+
+Retroalimentación
+Todos ellos son modelos de clasificación, dentro de la tipología del aprendizaje supervisado donde contamos con datos etiquetados en función de la categoría a la que pertenezcan.
+
+Pregunta 2
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+Naive Bayes en un modelo de inteligencia artificial:
+
+Pregunta 2Respuesta
+
+a.
+Probabilístico.
+
+
+b.
+De transformación de dimensionalidad.
+
+
+c.
+De resolución de problemas complejos.
+
+
+d.
+De detección de anomalías.
+
+Retroalimentación
+Se trata de un modelo probabilístico basado en la probabilidad condicionada.
+
+Pregunta 3
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+Las máquinas de vectores de soporte o SVM son un modelo de inteligencia artificial:
+
+Pregunta 3Respuesta
+
+a.
+Probabilístico.
+
+
+b.
+De transformación de dimensionalidad.
+
+
+c.
+De ensemble de modelos.
+
+
+d.
+De detección de anomalías.
+
+Retroalimentación
+SVM plantea una transformación de los datos que disponemos a un nuevo espacio multidimensional, a fin de poder facilitar la clasificación de los mismos.
+
+Pregunta 4
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+En el método de los K-vecinos, el parámetro K indica:
+
+Pregunta 4Respuesta
+
+a.
+El número de variables a considerar.
+
+
+b.
+El número de puntos más cercanos a un punto dado.
+
+
+c.
+El número de posibles clases con que contamos a la salida.
+
+
+d.
+Ninguna de los anteriores.
+
+Retroalimentación
+K es el número de vecinos o puntos más cercanos al punto o instancia del conjunto de datos, que estamos considerando.
+
+Pregunta 5
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+Queremos sobre nuestra base de datos de clientes de una gran tienda de muebles, establecer asociaciones de preferencia de compra entre aquellos que adquieren un sillón motorizado. Podremos modelar nuestro problema mediante:
+
+Pregunta 5Respuesta
+
+a.
+Naive Bayes
+
+
+b.
+Máquinas de vectores de soporte.
+
+
+c.
+Método de los k-vecinos.
+
+
+d.
+Ninguna de las anteriores.
+
+Retroalimentación
+Ninguna de las técnicas especificadas podría modelar el problema planteado, ya que no contamos con un conjunto de datos etiquetado donde poder establecer un problema de clasificación.
+--
+Pregunta 1
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+¿Qué implica que las redes neuronales artificiales sean bioinspiradas?:
+
+Pregunta 1Respuesta
+
+a.
+Emulan un comportamiento presente en la naturaleza, como el del cerebro humano.
+
+
+b.
+Se basan en algoritmos genéticos.
+
+
+c.
+El cerebro humano se basa en el comportamiento de las redes neuronales artificiales.
+
+
+d.
+Ninguna de las anteriores.
+
+Retroalimentación
+La bioinspiración se fundamenta en el hecho que las redes neuronales emulan el comportamiento y desempeño del cerebro humano.
+
+Pregunta 2
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+¿Qué función realizan las dendritas de las neuronas?:
+
+Pregunta 2Respuesta
+
+a.
+Transmiten el impulso eléctrico a otras neuronas.
+
+
+b.
+Reciben el impulso nervioso.
+
+
+c.
+Fijan el umbral de excitación neuronal.
+
+
+d.
+Reciben y transmiten impulsos.
+
+Retroalimentación
+Las dendritas son las partes de la neurona encargadas de recibir el impulso nervioso.
+
+Pregunta 3
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+¿Con qué parte de la neurona podríamos identificar la salida de una red neuronal artificial?:
+
+Pregunta 3Respuesta
+
+a.
+Axón.
+
+
+b.
+Dendrita.
+
+
+c.
+Cuerpo neuronal.
+
+
+d.
+Ninguna de las anteriores.
+
+Retroalimentación
+El axón neuronal es el que envía la señal a otras neuronas o a efectores como los músculos, trazando un símil posible con la salida de una red neuronal.
+
+Pregunta 4
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+¿Cuáles de las siguientes afirmaciones no puede ser considerada ventaja de una red neuronal artificial?:
+
+Pregunta 4Respuesta
+
+a.
+Tolerancia a fallos.
+
+
+b.
+Robustez frente a datos ruidosos.
+
+
+c.
+Necesidad muy escasa de recurso computacional.
+
+
+d.
+Un nivel de confianza máximo.
+
+Retroalimentación
+Por lo general, las redes neuronales artificiales tienen unos requisitos computacionales considerables.
+
+Pregunta 5
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+¿Cuáles de las siguientes afirmaciones pueden ser consideradas desventajas de una red neuronal artificial?
+
+Pregunta 5Respuesta
+
+a.
+Necesidad de gran cantidad de datos.
+
+
+b.
+Dificultad de interpretación del proceso para llegar a los resultados.
+
+
+c.
+Cierta tendencia al sobreajuste.
+
+
+d.
+Todas las anteriores.
+
+Retroalimentación
+La necesidad de datos, la complejidad para poder interpretar el proceso por el que se llega a una predicción y la tendencia al sobreajuste, son desventajas de las RNA.
+--
+Pregunta 1
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+La red neuronal más longeva es:
+
+Pregunta 1Respuesta
+
+a.
+El perceptrón.
+
+
+b.
+La red neuronal recurrente.
+
+
+c.
+La red neuronal multicapa o feedforward.
+
+
+d.
+La red neuronal convolucional.
+
+Retroalimentación
+El modelo de perceptrón, es la red neuronal primigenia.
+
+Pregunta 2
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+Las funciones de activación en las redes neuronales feedforward pueden ser:
+
+Pregunta 2Respuesta
+
+a.
+Sigmoide.
+
+
+b.
+Tangente hiperbólica.
+
+
+c.
+Arco tangente.
+
+
+d.
+Todas las anteriores.
+
+Retroalimentación
+Tanto la sigmoide, como la tangente hiperbólica y arco tangente, son funciones que pueden ser usadas en las RNA feedforward.
+
+Pregunta 3
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+El mecanismo de retropropagación transmite el error recogido a la salida de la red neuronal únicamente hacia la capa oculta en conexión directa con la capa de salida:
+
+Pregunta 3Respuesta
+
+a.
+Verdadero.
+
+
+b.
+Falso. Se redirige a toda la red
+
+
+c.
+Falso. Se redirige únicamente a la capa de entrada.
+
+
+d.
+El mecanismo de retropropagación no transmite el error, si no los valores de los pesos.
+
+Retroalimentación
+El error se transmite a toda la red neuronal para provocar una nueva actualización de pesos en función de los resultados obtenidos.
+
+Pregunta 4
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+Si nuestro dataset está formado por series temporales de temperaturas recogidas a lo largo de una semana, un modelo óptimo de red neuronal para resolver un problema de predicción sería:
+
+Pregunta 4Respuesta
+
+a.
+Un modelo perceptrón simple.
+
+
+b.
+Una red neuronal convolucional.
+
+
+c.
+Una red neuronal recurrente.
+
+
+d.
+Ninguna de las anteriores.
+
+Retroalimentación
+Las redes neuronales recurrentes poseen una conceptualización que se adapta muy bien a las series temporales, ya que almacenan estados intermedios útiles para la realización de predicciones.
+
+Pregunta 5
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+Una convolución en una red neuronal convolucional es:
+
+Pregunta 5Respuesta
+
+a.
+La aplicación de un filtro o máscara para extracción de características en imágenes.
+
+
+b.
+Un bucle de retroalimentación en la red.
+
+
+c.
+Una operación de retropropagación de valores de error detectados a la salida.
+
+
+d.
+Ninguno de los anteriores.
+
+Retroalimentación
+Una convolución es la aplicación de un filtro o máscara para extracción de características en imágenes, en base a detección y reconocimiento de patrones en la
+--
+Pregunta 1
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+¿En qué paradigma encuadramos las redes neuronales artificiales?:
+
+Pregunta 1Respuesta
+
+a.
+Aprendizaje por refuerzo.
+
+
+b.
+Solo en aprendizaje supervisado.
+
+
+c.
+Solo en aprendizaje no supervisado.
+
+
+d.
+Ninguna de las anteriores.
+
+Retroalimentación
+Aunque son más comunes las RNA asociadas a técnicas de clasificación y regresión en el paradigma supervisado, también hay implementaciones de redes neuronales no supervisadas, como los autoencoders.
+
+Pregunta 2
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+¿Qué tipo de problema tendríamos que afrontar para predecir la tensión arterial de un paciente en base a un conjunto de características del mismo?:
+
+Pregunta 2Respuesta
+
+a.
+Clasificación.
+
+
+b.
+Regresión.
+
+
+c.
+Agrupamiento.
+
+
+d.
+Ninguna de las anteriores.
+
+Retroalimentación
+Estaríamos tratando de predecir un valor numérico de una variable continua.
+
+Pregunta 3
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+¿Qué tipo de RNA implementaríamos para un vehículo autónomo que necesita soporte a la toma de decisiones mediante reconocimiento de patrones en imágenes en tiempo real captadas en la propia vía?
+
+Pregunta 3Respuesta
+
+a.
+Perceptrón.
+
+
+b.
+Red neuronal feedforward.
+
+
+c.
+Red neuronal convolucional.
+
+
+d.
+Ninguna de las anteriores.
+
+Retroalimentación
+La especialización de las redes convolucionales radica en el análisis de imágenes para extracción de características y detección de patrones.
+
+Pregunta 4
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+Contamos con una base de clientes etiquetada. El predecir mediante una red neuronal si un cliente de un préstamo bancario amortizará el mismo en tiempo o no podría ser resuelto mediante técnicas de:
+
+Pregunta 4Respuesta
+
+a.
+Clasificación.
+
+
+b.
+Regresión.
+
+
+c.
+Detección de anomalías.
+
+
+d.
+Ninguna de las anteriores.
+
+Retroalimentación
+Sería un supuesto de aprendizaje supervisado, con datos conocidos y trataríamos de realizar una clasificación biclase entre amortización en tiempo o no.
+
+Pregunta 5
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+Deseamos simular el comportamiento de una máquina de clasificación de monedas mediante una red neuronal, ¿es posible?:
+
+Pregunta 5Respuesta
+
+a.
+No.
+
+
+b.
+Sí, pero considerando que el modelo debe ser una red recurrente.
+
+
+c.
+Sí, mediante una red neuronal feedforward que pueda predecir la clase de una moneda determinada a través de datos aprendidos.
+
+
+d.
+Ninguna de las anteriores.
+
+Retroalimentación
+Se podría implementar una red entrenada con los tipos de moneda aceptables, y en función de las características de la moneda nueva, clasificar la misma.
+--
+Pregunta 1
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+La idea de base tras un modelo convolucional es:
+
+Pregunta 1Respuesta
+
+a.
+Crear nuevas imágenes sintéticas para mejorar el modelo.
+
+
+b.
+Establecer predicciones sobre series temporales.
+
+
+c.
+La reducción del tamaño de las imágenes preservando sus características.
+
+
+d.
+Ninguna de las anteriores.
+
+Retroalimentación
+El planteamiento de los modelos convolucionales se basa en la extracción de características fundamentales de imágenes reduciéndolas para facilitar el procesamiento.
+
+Pregunta 2
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+¿Cuáles de las siguientes capas no se encuentran en un modelo convolucional?:
+
+Pregunta 2Respuesta
+
+a.
+Capas de muestreo o pooling.
+
+
+b.
+Capas de entrada y salida.
+
+
+c.
+Capas convolucionales.
+
+
+d.
+Todas se encuentran en una red neuronal convolucional.
+
+Retroalimentación
+La red puede contener capas de muestreo, entrada y salida, así como convolucionales.
+
+Pregunta 3
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+¿En qué consiste el overfitting?:
+
+Pregunta 3Respuesta
+
+a.
+Pérdida de capacidad generalización por parte del modelo.
+
+
+b.
+Pérdida de capacidad de predicción sobre los datos de entrenamiento.
+
+
+c.
+Incremento de consumo de recursos computacionales.
+
+
+d.
+Ninguna de las anteriores.
+
+Retroalimentación
+El overfitting es la pérdida de capacidad de generalización por parte del modelo, que «memoriza» los patrones que encuentra en los datos de entrenamiento.
+
+Pregunta 4
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+Cuál de las siguientes técnicas no es considerada como de regularización en una red neuronal convolucional:
+
+Pregunta 4Respuesta
+
+a.
+Eliminación selectiva de neuronas.
+
+
+b.
+Reducción del tamaño de la imagen.
+
+
+c.
+Parada selectiva del entrenamiento.
+
+
+d.
+Capas de muestreo o pooling.
+
+Retroalimentación
+Reducir el tamaño de una imagen no es una técnica de regularización válida, además, dificultará al modelo poder extraer características relevantes.
+
+Pregunta 5
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+¿Qué librería de inteligencia artificial nos permite la configuración de arquitecturas de red neuronal convolucional?:
+
+Pregunta 5Respuesta
+
+a.
+Scikit learn.
+
+
+b.
+Numpy.
+
+
+c.
+Matplotlib.
+
+
+d.
+TensorFlow.
+
+Retroalimentación
+TensorFlow nos permite crear arquitecturas de red neuronal convolucional
+--
+Pregunta 1
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+La idea de base tras un autoencoder es:
+
+Pregunta 1Respuesta
+
+a.
+Crear nuevas imágenes sintéticas para mejorar el modelo.
+
+
+b.
+Establecer predicciones sobre series temporales.
+
+
+c.
+La reducción de los datos preservando sus características.
+
+
+d.
+Ninguna de las anteriores.
+
+Retroalimentación
+El planteamiento de los autoencoders se basa en la reducción de la información de entrada para aprender lo fundamental de la misma.
+
+Pregunta 2
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+¿Qué proporción mantienen las capas de entrada y salida de un autoencoder?:
+
+Pregunta 2Respuesta
+
+a.
+Deben ser iguales.
+
+
+b.
+La entrada tiene una dimensión acorde a los datos, y la salida queda en función del número de clases a predecir.
+
+
+c.
+La entrada tiene una dimensión acorde a los datos, y la salida es única.
+
+
+d.
+Ninguna de las anteriores.
+
+Retroalimentación
+La entrada y la salida de un autoencoder deben ser del mismo tamaño, ya que el proceso de decodificación devuelve el tamaño original a la entrada.
+
+Pregunta 3
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+¿Cuál de las siguientes tipologías no es considerada para los autoencoders?:
+
+Pregunta 3Respuesta
+
+a.
+Apilado.
+
+
+b.
+Variacional.
+
+
+c.
+Disperso.
+
+
+d.
+Integrado.
+
+Retroalimentación
+Las tipologías más comunes de autoencoder son apilado, variacional, disperso y de adición de ruido.
+
+Pregunta 4
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+¿Cuál de los siguientes casos de uso no podría ser modelado mediante un autoencoder?:
+
+Pregunta 4Respuesta
+
+a.
+Compresión de imágenes conservando las características fundamentales.
+
+
+b.
+Detección de fraude en transacciones bancarias.
+
+
+c.
+Predicción del precio de una vivienda sobre un conjunto de datos etiquetados.
+
+
+d.
+Generación de textos interpolando cadenas perdidas.
+
+Retroalimentación
+Todos serían firmes candidatos a ser resueltos mediante la técnica de Autoencoders, a excepción del problema de regresión (aprendizaje supervisado) planteado en la opción C.
+
+Pregunta 5
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+¿Qué librería de inteligencia artificial nos permite la creación de autoencoders?:
+
+Pregunta 5Respuesta
+
+a.
+Scikit learn.
+
+
+b.
+Numpy.
+
+
+c.
+Matplotlib.
+
+
+d.
+TensorFlow.
+
+Retroalimentación
+TensorFlow nos permite crear Autoencoders.
+--
+Pregunta 1
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+¿Qué cambio de paradigma plantea el aprendizaje por refuerzo?:
+
+Pregunta 1Respuesta
+
+a.
+De minimizar el error a maximizar la recompensa.
+
+
+b.
+De maximizar la recompensa a minimizar el error.
+
+
+c.
+De minimizar el error a minimizar el número de pasos para conseguir una recompensa.
+
+
+d.
+Ninguna de las anteriores.
+
+Retroalimentación
+El aprendizaje supervisado plantea como máxima la minimización del error cometido, mientras que el aprendizaje por refuerzo en enfoca en obtener recompensas máximas sobre un entorno.
+
+Pregunta 2
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+¿Cuáles de los siguientes conceptos no relacionan a agente y ambiente en un entorno de aprendizaje por refuerzo?:
+
+Pregunta 2Respuesta
+
+a.
+Recompensa.
+
+
+b.
+Acción.
+
+
+c.
+Función de activación.
+
+
+d.
+Estado.
+
+Retroalimentación
+La función de activación es propia de redes neuronales, no del paradigma del aprendizaje por refuerzo.
+
+Pregunta 3
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+El aprendizaje por refuerzo sigue un enfoque:
+
+Pregunta 3Respuesta
+
+a.
+Model-free.
+
+
+b.
+Model-based.
+
+
+c.
+Model-building.
+
+
+d.
+Ninguna de las anteriores.
+
+Retroalimentación
+El aprendizaje por refuerzo no se basa en la interacción con un modelo de datos y predicciones sobre instancias conocidas, si no sobre la relación con el ambiente.
+
+Pregunta 4
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+Si deseamos optimizar nuestro sistema de aprendizaje por refuerzo, deberemos potenciar:
+
+Pregunta 4Respuesta
+
+a.
+Las técnicas de exploración frente a las de explotación.
+
+
+b.
+Las técnicas de explotación frente a las de exploración.
+
+
+c.
+El equilibrio entre técnicas de exploración y de explotación.
+
+
+d.
+Ninguna de las anteriores.
+
+Retroalimentación
+De un buen equilibrio entre técnicas depende el poder maximizar la obtención de recompensas.
+
+Pregunta 5
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+¿Cuál de los siguientes supuestos no se podría plantear mediante el paradigma del aprendizaje por refuerzo?:
+
+Pregunta 5Respuesta
+
+a.
+Robots que mueven cajas en un almacén.
+
+
+b.
+Sistemas de asistencia a la conducción y planificación de rutas.
+
+
+c.
+Ajustes de planes de tratamiento médico en función de la respuesta del paciente.
+
+
+d.
+Clasificar un automóvil entre varias gamas posibles.
+
+Retroalimentación
+A, B y C pueden ser planteados mediante técnicas de aprendizaje por refuerzo, mientras que D es un problema de clasificación a partir de datos conocidos.
+--
+Pregunta 1
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+¿En qué paradigma encuadramos las técnicas de clustering?
+
+Pregunta 1Respuesta
+
+a.
+Aprendizaje por refuerzo.
+
+
+b.
+Aprendizaje supervisado.
+
+
+c.
+Aprendizaje no supervisado.
+
+
+d.
+Ninguna de las anteriores.
+
+Retroalimentación
+Las técnicas de clustering o agrupamiento no cuentan con conjuntos de datos etiquetados, por lo que se encuadran en el paradigma del aprendizaje no supervisado.
+
+Pregunta 2
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+¿Cuál es la filosofía de las técnicas de clustering?
+
+Pregunta 2Respuesta
+
+a.
+Agrupación de objetos diferentes.
+
+
+b.
+Agrupación de objetos con características comunes.
+
+
+c.
+Agrupación de objetos creando grupos lo más similares entre sí.
+
+
+d.
+Ninguna de las anteriores.
+
+Retroalimentación
+Las técnicas de clustering proponen la agrupación de objetos con características comunes y diferentes a los objetos de otras clases.
+
+Pregunta 3
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+¿Cuáles de las siguientes tipologías no está considerada como de agrupamiento?
+
+Pregunta 3Respuesta
+
+a.
+Exclusivos.
+
+
+b.
+Jerárquicos.
+
+
+c.
+Aglomerativos.
+
+
+d.
+Todas las anteriores.
+
+Retroalimentación
+Las técnicas de agrupamiento se pueden dividir en exclusivas, jerárquicas, aglomerativas, y además solapadas y probabilistas.
+
+Pregunta 4
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+En las técnicas de clustering se asigna un objeto a un clúster determinado cuando
+
+Pregunta 4Respuesta
+
+a.
+La distancia del objeto al clúster es máxima.
+
+
+b.
+El clúster está vacío.
+
+
+c.
+La distancia del objeto al clúster es mínima.
+
+
+d.
+El valor del objeto coincide con algún valor de objeto dentro del clúster.
+
+Retroalimentación
+En las técnicas de clustering, un objeto se incluye en aquel clúster de distancia mínima al objeto, escogiendo una estrategia de cálculo de distancias apropiada.
+
+Pregunta 5
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+¿Cuál de los siguientes problemas no podría ser resuelto mediante técnicas de clustering?
+
+Pregunta 5Respuesta
+
+a.
+Segmentación de clientes para conocer patrones de compra.
+
+
+b.
+Conocer el impacto de una medida sanitaria adoptada en un país.
+
+
+c.
+Recomendar series de una plataforma de streaming.
+
+
+d.
+Predecir la longitud de un vídeo que más puede interesar a un usuario.
+
+Retroalimentación
+Predecir la longitud de un vídeo es un problema de aprendizaje supervisado (regresión).
+--
+Pregunta 1
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+El algoritmo k-means es una técnica
+
+Pregunta 1Respuesta
+
+a.
+De agrupamiento jerárquico.
+
+
+b.
+De agrupamiento solapado.
+
+
+c.
+De agrupamiento exclusivo.
+
+Retroalimentación
+K-means define una estrategia mediante la que un elemento sólo puede ser asignado a un clúster determinado y sólo a uno.
+
+Pregunta 2
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+¿Qué determina el valor de K en el algoritmo K-means?
+
+Pregunta 2Respuesta
+
+a.
+La distancia mínima a considerar para incluir un elemento en un grupo.
+
+
+b.
+El número de grupos para el algoritmo.
+
+
+c.
+El número máximo de elementos para el algoritmo.
+
+
+d.
+El número máximo de iteraciones para el algoritmo.
+
+Retroalimentación
+En el algoritmo k-means, k representa el número de grupos previamente seleccionado, elegido de forma ideal con conocimiento experto del dominio del problema.
+
+Pregunta 3
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+¿Cuál de los siguientes conceptos no puede ser considerada una fortaleza de k-means?
+
+Pregunta 3Respuesta
+
+a.
+Flexibilidad.
+
+
+b.
+Simplicidad.
+
+
+c.
+Eficiencia.
+
+
+d.
+Independencia del dominio.
+
+Retroalimentación
+El conocimiento del dominio del problema es crucial para la correcta interpretación de los resultados en el algoritmo k-means.
+
+Pregunta 4
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+¿Cuál de los siguientes conceptos es considerado una debilidad de k-means?
+
+Pregunta 4Respuesta
+
+a.
+Aleatoriedad.
+
+
+b.
+Dependencia del dominio.
+
+
+c.
+No explicabilidad de los grupos formados.
+
+
+d.
+Todas las anteriores.
+
+Retroalimentación
+k-means presenta un componente de aleatoriedad que puede suponer el no encontrar el conjunto óptimo de clústeres.
+
+Pregunta 5
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+El algoritmo k-means
+
+Pregunta 5Respuesta
+
+a.
+No podría ser utilizado como primer paso para establecer una clasificación de un conjunto de datos no etiquetado.
+
+
+b.
+Podría ser utilizado como primer paso para establecer una clasificación de un conjunto de datos no etiquetado.
+
+
+c.
+Podría ser utilizado como primer paso para establecer una regresión de un conjunto de datos no etiquetado.
+
+
+d.
+Ninguna de las anteriores.
+
+Retroalimentación
+k-means podría, sobre un conjunto de datos no etiquetado, establecer una serie de grupos o categorías que podrían ser consideradas como las clases de salida de un algoritmo de aprendizaje supervisado.
+--
+Pregunta 1
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+El agrupamiento jerárquico aglomerativo
+
+Pregunta 1Respuesta
+
+a.
+Crea grupos de forma ascendente, hasta que incluye todos los elementos en un único grupo.
+
+
+b.
+Crea grupos de forma descendente, hasta que divide un único grupo en todos sus elementos.
+
+
+c.
+Crea grupos de forma ascendente o descendente, en función del problema a resolver.
+
+
+d.
+Crea grupos en función de un parámetro K.
+
+Retroalimentación
+El algoritmo de agrupamiento jerárquico crea grupos desde una primera iteración donde cada elemento es un grupo, hasta incluirlos todos en el mismo.
+
+Pregunta 2
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+El agrupamiento jerárquico divisivo
+
+Pregunta 2Respuesta
+
+a.
+Crea grupos de forma ascendente, hasta que incluye todos los elementos en un único grupo.
+
+
+b.
+Crea grupos de forma descendente, hasta que consigue un único grupo con todos los elementos.
+
+
+c.
+Crea grupos de forma ascendente o descendente, en función del problema a resolver.
+
+
+d.
+Crea grupos en función de un parámetro K.
+
+Retroalimentación
+El algoritmo de agrupamiento divisivo crea grupos desde una primera iteración donde sólo dispone de un grupo con todos los elementos, hasta generar un grupo por cada uno de ellos.
+
+Pregunta 3
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+¿Cómo se denomina el gráfico que ilustra un agrupamiento jerárquico?
+
+Pregunta 3Respuesta
+
+a.
+Histograma.
+
+
+b.
+Sendograma.
+
+
+c.
+Dendrograma.
+
+
+d.
+Exograma.
+
+Retroalimentación
+El dendrograma es la representación gráfica estándar y unívoca para ilustrar los arreglos producidos por algoritmos de agrupamiento jerárquico.
+
+Pregunta 4
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+En el paso inicial de un algoritmo de agrupamiento jerárquico divisivo
+
+Pregunta 4Respuesta
+
+a.
+Se asigna cada elemento a un grupo.
+
+
+b.
+Se parte de un único grupo.
+
+
+c.
+Se parte de un número de grupos predefinido K.
+
+
+d.
+Ninguna de las anteriores.
+
+Retroalimentación
+En el algoritmo de agrupamiento divisivo, se crean grupos desde una primera iteración donde solo se dispone de un grupo con todos los elementos, hasta generar un grupo por cada uno de ellos.
+
+Pregunta 5
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+¿Qué librería de inteligencia artificial contiene los métodos de agrupamiento jerárquico?
+
+Pregunta 5Respuesta
+
+a.
+TensorFlow.
+
+
+b.
+Keras.
+
+
+c.
+Scipy.
+
+
+d.
+Scikit Learn.
+
+Retroalimentación
+Scikit learn contiene las principales librerías de métodos de aprendizaje automático, como los de agrupamiento k-means y jerárquico.
+--
+Pregunta 1
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+En el filtrado colaborativo basado en usuarios
+
+Pregunta 1Respuesta
+
+a.
+Se recomienda contenido similar a los ítems que han recomendado otros usuarios.
+
+
+b.
+Se recomienda contenido similar a los ítems que han recomendado otros usuarios con características similares.
+
+
+c.
+Se recomienda contenido basado en ítems similares.
+
+
+d.
+Ninguna de las anteriores.
+
+Retroalimentación
+El filtrado colaborativo establece recomendaciones para un usuario basadas en la similitud con otros usuarios que previamente han recomendado ese contenido.
+
+Pregunta 2
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+Las técnicas de cálculo de similitud, como la del coseno, pueden ser aplicadas a
+
+Pregunta 2Respuesta
+
+a.
+Solo cálculo de similitud entre usuarios.
+
+
+b.
+Solo cálculo de similitud entre ítems.
+
+
+c.
+Tanto cálculo de similitud entre ítems como usuarios.
+
+
+d.
+La medida coseno no es considerada como de similitud.
+
+Retroalimentación
+La medida coseno puede ser considerada tanto para cálculo de similitud entre ítems, como para cálculo de similitud entre usuarios.
+
+Pregunta 3
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+En un sistema SLOPE-ONE, si únicamente tenemos dos usuarios y dos ítems, habiendo valorado el usuario 1 el primer ítem 8/10 y el segundo 9/10 ¿Qué valoración haría el usuario 2 del segundo ítem si ha valorado el primero con 7/10?
+
+Pregunta 3Respuesta
+
+a.
+7/10.
+
+
+b.
+8/10.
+
+
+c.
+9/10.
+
+
+d.
+10/10.
+
+Retroalimentación
+El algoritmo establece el cálculo del valor faltante como el cociente entre la suma de todas las diferencias en valoraciones entre ítem 2 e ítem 1 y el número de usuarios cuya valoración es conocida, sumado a la valoración conocida del usuario.
+
+Pregunta 4
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+El algoritmo ítem a ítem comienza con una tabla donde para cada usuario y una serie de contenidos, tenemos si el usuario recomienda dicho contenido
+
+Pregunta 4Respuesta
+
+a.
+Falso, el algoritmo comienza con una tabla de ítems y los ítems similares.
+
+
+b.
+Falso, el algoritmo comienza con una tabla de usuarios y la probabilidad que recomienden un ítem.
+
+
+c.
+Falso, el algoritmo comienza con una tabla de usuarios y las valoraciones que dan a todos los ítems.
+
+
+d.
+Verdadero.
+
+Retroalimentación
+El primer paso del algoritmo ítem a ítem, es la recogida en una tabla donde para cada usuario y una serie de contenidos, marcamos si el usuario recomienda dicho contenido.
+
+Pregunta 5
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+Los sistemas de recomendación colaborativa:
+
+Pregunta 5Respuesta
+
+a.
+Están dentro del paradigma del aprendizaje supervisado.
+
+
+b.
+Están dentro del paradigma del aprendizaje no supervisado.
+
+
+c.
+Están dentro del paradigma del aprendizaje por refuerzo.
+
+
+d.
+Están dentro del paradigma del aprendizaje difuso.
+
+Retroalimentación
+El filtrado colaborativo busca patrones latentes y agrupaciones (clusters) de usuarios o ítems similares dentro de la matriz de utilidad sin utilizar etiquetas de clase externas predefinidas, lo cual encaja en la definición de aprendizaje no supervisado (clustering/reducción de dimensionalidad).
+--
+Pregunta 1
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+Un sistema de recomendación basada en contenido
+
+Pregunta 1Respuesta
+
+a.
+Ubica su foco sobre la representación de los contenidos.
+
+
+b.
+Se centra en los diferentes usuarios y sus recomendaciones.
+
+
+c.
+Recomienda contenido similar a los ítems que han recomendado otros usuarios
+
+
+d.
+Ninguna de las anteriores.
+
+Retroalimentación
+La clave en los sistemas de recomendación basada en contenido, es contar con una representación acorde de los ítems disponibles para poder establecer relaciones de similaridad entre ellos.
+
+Pregunta 2
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+En un sistema de recomendación basada en contenido, ¿qué ítems se recomiendan a un usuario que previamente ha adquirido un ítem?
+
+Pregunta 2Respuesta
+
+a.
+Aquellos que hayan adquirido usuarios que adquirieron el mismo ítem.
+
+
+b.
+Aquellos que hayan adquirido usuarios que adquirieron ítems similares.
+
+
+c.
+Aquellos con una representación similar a la del ítem adquirido.
+
+
+d.
+Aquellos clasificados como los mejor valorados de la categoría.
+
+Retroalimentación
+En el sistema de recomendación basada en contenido, se recomiendan al usuario otros ítems con representación similar a la del ítem adquirido.
+
+Pregunta 3
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+A grandes rasgos, ¿qué plantea la técnica VSM Vector Space Model?
+
+Pregunta 3Respuesta
+
+a.
+Estructuración de información a partir de su representación vectorial.
+
+
+b.
+Selección de ítems en un espacio vectorial.
+
+
+c.
+Estructuración de información en función de la similitud coseno entre los distintos elementos.
+
+
+d.
+Ninguna de las anteriores.
+
+Retroalimentación
+La técnica VSM utiliza la representación vectorial de la información para crear una estructura de datos que permita establecer relaciones entre ítems.
+
+Pregunta 4
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+El método TF-IDF podría ser utilizado para
+
+Pregunta 4Respuesta
+
+a.
+Recomendar artículos similares.
+
+
+b.
+Recomendar libros similares.
+
+
+c.
+Recomendar posts similares.
+
+
+d.
+Todas las anteriores.
+
+Retroalimentación
+TF-IDF se especializa en el cálculo de la similitud de dos textos en función de la frecuencia de aparición de determinados términos.
+
+Pregunta 5
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+Los sistemas de recomendación basada en contenidos
+
+Pregunta 5Respuesta
+
+a.
+Son explicables.
+
+
+b.
+No permiten complementar la información de similitud con información subjetiva.
+
+
+c.
+No pueden aplicar dinámica inversa: identificar ítems que no van a ser recomendados.
+
+
+d.
+Ninguna de las anteriores.
+
+Retroalimentación
+Los sistemas de recomendación basada en contenidos son explicables, ya que cuentan con técnicas sencillas durante todo el proceso.
+--
+Pregunta 1
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+En la actualidad, los sistemas de recomendación híbridos
+
+Pregunta 1Respuesta
+
+a.
+Se encuentran en desuso.
+
+
+b.
+Mejoran las características de los sistemas de recomendación colaborativos o basada en contenidos.
+
+
+c.
+Su fundamentación es únicamente teórica, no existiendo implementaciones.
+
+
+d.
+No mejoran las características de los sistemas de recomendación colaborativos o basada en contenidos.
+
+Retroalimentación
+Al conceptualizarse como sistemas que hacen uso de las ventajas de los paradigmas de recomendación colaborativa y basada en contenidos, mejoran las características base de ambos.
+
+Pregunta 2
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+¿Cuál de las siguientes no es una tipología de hibridación?
+
+Pregunta 2Respuesta
+
+a.
+Sistemas conmutados.
+
+
+b.
+Sistemas combinados.
+
+
+c.
+Sistemas mixtos.
+
+
+d.
+Sistemas entrelazados.
+
+Retroalimentación
+Los sistemas híbridos de recomendación de contenidos se dividen en ponderados, conmutados, mixtos, combinados, en cascada y meta-recomendadores.
+
+Pregunta 3
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+¿En cuáles de los siguientes tipos de sistema de recomendación híbrida no influye el orden en el que se plantean los distintos sistemas componentes?
+
+Pregunta 3Respuesta
+
+a.
+Ponderados.
+
+
+b.
+Conmutados.
+
+
+c.
+En cascada.
+
+
+d.
+Combinados.
+
+Retroalimentación
+En los sistemas de recomendación híbridos en cascada, el orden de serialización de los modelos influye en las recomendaciones finales.
+
+Pregunta 4
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+En un sistema de recomendación mixto
+
+Pregunta 4Respuesta
+
+a.
+Se presentan varias recomendaciones al mismo tiempo.
+
+
+b.
+Se presenta un promedio de recomendaciones de varios sistemas.
+
+
+c.
+Se utilizan múltiples salidas de diferentes sistemas como entradas a un nuevo sistema.
+
+
+d.
+Ninguna de las anteriores.
+
+Retroalimentación
+En un sistema de recomendación mixto, se presentan varias recomendaciones al mismo tiempo.
+
+Pregunta 5
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+¿Qué tienen en común las plataformas como Amazon, Netflix y Spotify?
+
+Pregunta 5Respuesta
+
+a.
+Utilizan únicamente sistemas de recomendación basada en contenidos.
+
+
+b.
+Utilizan únicamente sistemas de recomendación basada en filtrado colaborativo.
+
+
+c.
+Requieren de modelos de alta eficiencia para aportar soluciones rápidas y realistas a sus usuarios.
+
+
+d.
+Ninguna de las anteriores.
+
+Retroalimentación
+La eficiencia es la máxima de los sistemas de recomendación de las principales plataformas, para intentar mantener al usuario y establecer recomendaciones ópti
+--
+Pregunta 1
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+¿Qué estructura común presenta un problema de búsqueda?
+
+Pregunta 1Respuesta
+
+a.
+Conjunto de datos y estrategia a seguir.
+
+
+b.
+Nodos de entrada, nodos de salida y función objetivo.
+
+
+c.
+Estado inicial, estado objetivo y operadores de transición entre estados.
+
+
+d.
+Ninguna de las anteriores.
+
+Retroalimentación
+Un problema de búsqueda necesita una estructura mínima sobre un conjunto de estados, que comprende un estado final y otro inicial, y una serie de operadores de transición a aplicar sobre el conjunto de estados.
+
+Pregunta 2
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+El algoritmo de búsqueda en profundidad se encuentra encuadrado en la tipología
+
+Pregunta 2Respuesta
+
+a.
+Búsqueda informada.
+
+
+b.
+Búsqueda no informada.
+
+
+c.
+Búsqueda entre adversarios.
+
+
+d.
+Búsqueda antagónica.
+
+Retroalimentación
+El algoritmo de búsqueda en profundidad es clasificado como de búsqueda no informada, ya que no posee una heurística que guíe el proceso de búsqueda.
+
+Pregunta 3
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+Un algoritmo de búsqueda no informada
+
+Pregunta 3Respuesta
+
+a.
+Utiliza una función heurística que guíe el proceso de búsqueda.
+
+
+b.
+Utiliza una función de recompensa que guíe el proceso de búsqueda.
+
+
+c.
+Utiliza una función de coste que guíe el proceso de búsqueda.
+
+
+d.
+Ninguna de las anteriores.
+
+Retroalimentación
+Los algoritmos de búsqueda no informada no poseen ninguna función que guíe el proceso de búsqueda.
+
+Pregunta 4
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+El algoritmo de búsqueda en profundidad
+
+Pregunta 4Respuesta
+
+a.
+Es completo y óptimo.
+
+
+b.
+Es incompleto y óptimo.
+
+
+c.
+Es incompleto y no óptimo.
+
+
+d.
+Es completo y no óptimo.
+
+Retroalimentación
+El algoritmo de búsqueda en profundidad es completo (encuentra una solución en el espacio de estados) pero no óptimo, ya que no produce la mejor de las soluciones posibles.
+
+Pregunta 5
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+¿Qué dos listas manejamos en un planificador STRIP?
+
+Pregunta 5Respuesta
+
+a.
+Lista de efectos y lista de eliminados.
+
+
+b.
+Lista de abiertos y lista de cerrados.
+
+
+c.
+Lista de nodos generados y lista de nodos expandidos.
+
+
+d.
+Lista de nodos creados y lista de nodos reservados.
+
+Retroalimentación
+Guardamos los efectos creados al aplicar las proposiciones y los efectos que dejan de existir (eliminados).
+--
+Pregunta 1
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+El algoritmo A* se puede encuadrar en la categoría de
+
+Pregunta 1Respuesta
+
+a.
+Búsqueda informada.
+
+
+b.
+Búsqueda no informada.
+
+
+c.
+Búsqueda codiciosa o Greedy.
+
+
+d.
+Ninguna de las anteriores.
+
+Retroalimentación
+El algoritmo A*, como proceso de búsqueda etiquetada, pertenece a la categoría de búsqueda informada.
+
+Pregunta 2
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+¿Cuál de las siguientes heurísticas podría valer como método para guiar la búsqueda?:
+
+Pregunta 2Respuesta
+
+a.
+Distancia de Manhattan.
+
+
+b.
+Distancia diagonal.
+
+
+c.
+Distancia euclídea.
+
+
+d.
+Todas las anteriores.
+
+Retroalimentación
+Todos los métodos citados pueden ser considerados como válidos para guiar el proceso de búsqueda.
+
+Pregunta 3
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+Una heurística debe ser
+
+Pregunta 3Respuesta
+
+a.
+Admisible y completa.
+
+
+b.
+Admisible y consistente.
+
+
+c.
+Completa y consistente.
+
+
+d.
+Finita y completa.
+
+Retroalimentación
+Una heurística debe no sobreestimar el coste de dar con la solución (admisible) y en cada nodo, no superar el coste de alcanzar el objetivo desde el sucesor más la distancia al sucesor (consistente).
+
+Pregunta 4
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+¿Qué necesitamos para poder implementar el algoritmo A*?
+
+Pregunta 4Respuesta
+
+a.
+Una lista de nodos explorados y otra de nodos por explorar.
+
+
+b.
+Una función de evaluación y una función de coste para alcanzar un nodo.
+
+
+c.
+Una función heurística.
+
+
+d.
+Todas las anteriores.
+
+Retroalimentación
+A, B y C son necesarias para poder construir el algoritmo A*.
+
+Pregunta 5
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+¿Qué mide la función heurística del algoritmo A*?
+
+Pregunta 5Respuesta
+
+a.
+El valor numérico de un nodo.
+
+
+b.
+El coste de ir desde el nodo inicial a un nodo cualquiera.
+
+
+c.
+El coste de ir desde un nodo cualquiera al nodo meta.
+
+
+d.
+El coste de ir desde un nodo al siguiente.
+
+Retroalimentación
+La función heurística fija el coste, mediante el método establecido, para alcanzar el nodo meta desde un nodo cualquiera.
+--
+Pregunta 1
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+¿Qué tipos de escenarios podemos encontrar en la búsqueda entre adversarios?
+
+Pregunta 1Respuesta
+
+a.
+Cooperativos, colaborativos e independientes.
+
+
+b.
+Cooperativos, colaborativos y antagónicos.
+
+
+c.
+Cooperativos y colaborativos.
+
+
+d.
+Colaborativos y antagónicos.
+
+Retroalimentación
+Los escenarios para la búsqueda entre adversarios pueden tener metas comunes (cooperativos), metas independientes (colaborativos) y metas opuestas (antagónicos).
+
+Pregunta 2
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+Podemos considerar la búsqueda entre adversarios como
+
+Pregunta 2Respuesta
+
+a.
+Informada.
+
+
+b.
+No informada.
+
+
+c.
+En profundidad y amplitud.
+
+
+d.
+Ninguna de las anteriores.
+
+Retroalimentación
+La búsqueda entre adversarios se erige como paradigma independiente dentro de las diferentes tipologías.
+
+Pregunta 3
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+¿Cuál de las siguientes afirmaciones sobre la búsqueda entre adversarios es falsa?
+
+Pregunta 3Respuesta
+
+a.
+Es un proceso de suma nula, lo que un jugador gana, lo pierde el otro.
+
+
+b.
+Cada acción no influye en la decisión de otros agentes.
+
+
+c.
+En cada momento cada agente dispone de información completa sobre el juego.
+
+
+d.
+Se trata de un proceso determinista, donde no influye el azar.
+
+Retroalimentación
+En la búsqueda entre adversarios, cada acción influye en la decisión que tomarán posteriormente otros agentes.
+
+Pregunta 4
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+¿Cómo se define la función de utilidad para una estrategia minimax?
+
+Pregunta 4Respuesta
+
+a.
+Probabilidad de ganar de un jugador dado.
+
+
+b.
+Número de acciones a realizar para conseguir ganar el juego.
+
+
+c.
+Diferencia entre las posibilidades de ganar de un jugador y las posibilidades de ganar del otro.
+
+
+d.
+Ninguna de las anteriores.
+
+Retroalimentación
+La función de utilidad se define como el número de posibilidades de ganar en el juego por parte de un jugador, menos el número de posibilidades de ganar que tiene el otro jugador.
+
+Pregunta 5
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+Con respecto a la poda alfa-beta presente en la estrategia minimax, si en un nodo max tenemos almacenado el valor 7 como máximo de los encontrados hasta el momento, y nos llega un valor Beta=8 ¿se producirá la poda?
+
+Pregunta 5Respuesta
+
+a.
+No, ya que la condición de poda establece que Alfa deba ser mayor o igual a Beta.
+
+
+b.
+Si.
+
+
+c.
+No, ya que la condición de poda establece que Alfa deba ser igual a Beta.
+
+
+d.
+Ninguna de las anteriores.
+--
+Pregunta 1
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+¿Qué facción de las siguientes no caracteriza a la incertidumbre en la representación de la información?
+
+Pregunta 1Respuesta
+
+a.
+Datos incompletos.
+
+
+b.
+Datos poco confiables.
+
+
+c.
+Datos deslocalizados.
+
+
+d.
+Datos ruidosos o distorsionados.
+
+Retroalimentación
+La localización del dato no es un factor a tener en cuenta para considerar incertidumbre en un sistema de información.
+
+Pregunta 2
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+Con la probabilidad condicionada estudiamos
+
+Pregunta 2Respuesta
+
+a.
+La probabilidad de ocurrencia de una hipótesis.
+
+
+b.
+La probabilidad de ocurrencia de una hipótesis respecto a un hecho observado.
+
+
+c.
+La probabilidad de ocurrencia de una hipótesis respecto a la probabilidad de ocurrencia de una segunda hipótesis.
+
+
+d.
+Ninguna de las anteriores.
+
+Retroalimentación
+La probabilidad condicionada es fundamenta en el cálculo de la probabilidad de ocurrencia de una hipótesis una vez ha acontecido un hecho.
+
+Pregunta 3
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+En entornos de incertidumbre y en términos de probabilidad, ¿cuánto deben sumar todas las evidencias planteadas y que conducen a corroborar o refutar una hipótesis?
+
+Pregunta 3Respuesta
+
+a.
+1.
+
+
+b.
+0.
+
+
+c.
+Un valor en el intervalo [-1,1].
+
+
+d.
+Un valor en el intervalo [0,1].
+
+Retroalimentación
+La unión de evidencias en entornos de incertidumbre, es un conjunto disjunto, por lo cual el valor de la suma de todas ellas debe ser 1.
+
+Pregunta 4
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+¿Cuáles de las siguientes afirmaciones puede ser consideradas como limitaciones del razonamiento bayesiano?
+
+Pregunta 4Respuesta
+
+a.
+Rango de conocimiento inabarcable.
+
+
+b.
+Incremento de necesidad de recursos computacionales.
+
+
+c.
+Se depende demasiado de la fiabilidad de los datos estadísticos.
+
+
+d.
+Todas las anteriores.
+
+Retroalimentación
+En el razonamiento bayesiano el rango de conocimiento de las probabilidades posibles debe ser muy alto, lo que conlleva una necesidad de recurso computacional elevada también. Además, se depende de cómo de fiables sean los datos estadísticos de base, por lo que es fundamental la interacción con un experto en la problemática.
+
+Pregunta 5
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+¿Qué modelo surge como para poder paliar las limitaciones del razonamiento bayesiano?
+
+Pregunta 5Respuesta
+
+a.
+Los factores de certeza.
+
+
+b.
+Las máquinas de vectores de soporte.
+
+
+c.
+El modelo simplificado de Bayes.
+
+
+d.
+El modelo de Naïve-Bayes.
+
+Retroalimentación
+El modelo de Naïve Bayes simplifica las limitaciones planteando una solución de clasificación en base a probabilidad condicionada
+--
+Pregunta 1
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+Los factores de certeza son
+
+Pregunta 1Respuesta
+
+a.
+Una forma explícita de razonamiento bayesiano.
+
+
+b.
+Una forma explícita de lógica difusa.
+
+
+c.
+Un modelo alternativo al razonamiento bayesiano.
+
+
+d.
+Una técnica de aprendizaje no supervisado.
+
+Retroalimentación
+Los factores de certeza surgen en los años 70 como alternativa para paliar las deficiencias del modelo de razonamiento bayesiano.
+
+Pregunta 2
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+¿Qué limitaciones puede presentar un modelo basado en factores de certeza como MYCIN?
+
+Pregunta 2Respuesta
+
+a.
+Requisitos computacionales elevados.
+
+
+b.
+Base de conocimiento inabarcable.
+
+
+c.
+Modelo de difícil interpretación.
+
+
+d.
+Incoherencias en salidas con entradas similares.
+
+Retroalimentación
+En el sistema de recomendación terapéutica MYCIN, se podían dar incoherencias cuando las enfermedades a diagnosticar incluían sintomatologías muy similares.
+
+Pregunta 3
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+Un factor de certeza para una regla con solo un antecedente se calcula en función de
+
+Pregunta 3Respuesta
+
+a.
+Los factores de certeza de antecedente y consecuente.
+
+
+b.
+El factor de certeza del consecuente.
+
+
+c.
+El factor de certeza del antecedente.
+
+
+d.
+La probabilidad condicionada de antecedente y consecuente.
+
+Retroalimentación
+El cálculo se realiza como el producto de los factores de certeza individuales de antecedente y consecuente.
+
+Pregunta 4
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+Un factor de certeza para una regla con varios antecedentes en forma de conjunción se calcula en función de
+
+Pregunta 4Respuesta
+
+a.
+El máximo de los factores de certeza presentes en el antecedente.
+
+
+b.
+El mínimo de los factores de certeza presentes en el antecedente.
+
+
+c.
+La suma de los factores de certeza presentes en el antecedente.
+
+
+d.
+El producto de los factores de certeza presentes en el antecedente.
+
+Retroalimentación
+En el caso de disponer de múltiples antecedentes formando una conjunción, los factores de certeza de las reglas se propagan (calculan) como el mínimo de los factores de certeza presentes en el antecedente y el factor de certeza del consecuente.
+
+Pregunta 5
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+Un factor de certeza para una regla con varios antecedentes en forma de disyunción se calcula en función de
+
+Pregunta 5Respuesta
+
+a.
+El máximo de los factores de certeza presentes en el antecedente.
+
+
+b.
+El mínimo de los factores de certeza presentes en el antecedente.
+
+
+c.
+La suma de los factores de certeza presentes en el antecedente.
+
+
+d.
+El producto de los factores de certeza presentes en el antecedente.
+
+Retroalimentación
+En el caso de disponer de múltiples antecedentes formando una disyunción, los factores de certeza de las reglas se propagan (calculan) como el máximo de los factores de certeza presentes en el antecedente y el factor de certeza del consecuente o.
+--
+Pregunta 1
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+En la teoría de conjuntos tradicional, la pertenencia de un elemento a un conjunto se modelo como
+
+Pregunta 1Respuesta
+
+a.
+Un valor binario pertenece/no pertenece.
+
+
+b.
+Un valor de probabilidad de pertenencia.
+
+
+c.
+Un rango de probabilidades de pertenencia.
+
+
+d.
+Ninguna de las anteriores.
+
+Retroalimentación
+En la lógica tradicional, la pertenencia de un elemento a un conjunto se representa mediante la catalogación binaria de SI o NO pertenencia al conjunto.
+
+Pregunta 2
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+¿Cuál de las siguientes no es una ventaja que plantea la lógica difusa?
+
+Pregunta 2Respuesta
+
+a.
+Presenta modelos simplificados.
+
+
+b.
+Flexibilidad en la realización de modificaciones.
+
+
+c.
+Intuitividad al presentar modelos mejor conectados con el razonamiento humano.
+
+
+d.
+Todas las anteriores pueden ser consideradas ventajas.
+
+Retroalimentación
+Simplificación, flexibilidad e intuitividad, son ventajas que presentan los modelos basados en lógica difusa.
+
+Pregunta 3
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+¿Qué define un conjunto difuso?
+
+Pregunta 3Respuesta
+
+a.
+La pertenencia o no de un valor a dicho conjunto.
+
+
+b.
+Una graduación de probabilidad de pertenencia de un valor a un conjunto.
+
+
+c.
+Un conjunto de valores booleanos.
+
+
+d.
+Ninguna de las anteriores.
+
+Retroalimentación
+En los conjuntos difusos, se asigna una probabilidad de pertenencia de los valores a dicho conjunto, en contrapartida de la asignación booleana.
+
+Pregunta 4
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+¿Cuáles de los siguientes componentes no forma parte del modelo de variables lingüísticas?
+
+Pregunta 4Respuesta
+
+a.
+Un conjunto de valores lingüísticos.
+
+
+b.
+Un conjunto de reglas sintácticas.
+
+
+c.
+Un conjunto de reglas semánticas.
+
+
+d.
+Un conjunto de reglas léxicas.
+
+Retroalimentación
+El modelo de variables lingüísticas empleado para modelar lógica difusa, se compone, además de las variables, de un universo de discurso, y de un conjunto de reglas sintácticas y semánticas.
+
+Pregunta 5
+Correcta
+Puntúa 2.00 sobre 2.00
+Señalar con bandera la pregunta
+Texto de la pregunta
+Supongamos el sistema de control presente en un aparato de aire acondicionado, que demanda un funcionamiento suave y adaptativo. ¿Tendría sentido modelar su comportamiento mediante un sistema de lógica difusa?
+
+Pregunta 5Respuesta
+
+a.
+No, únicamente sería factible un modelo matemático.
+
+
+b.
+Sí, mediante reglas y conjuntos difusos que se adapten a los distintos rangos de temperatura susceptibles de ser usados por un ser humano.
+
+
+c.
+No, no sería factible ni modelo matemático ni sistema de lógica difusa.
+
+
+d.
+Ninguna de las anteriores.
+
+Retroalimentación
+La lógica difusa podría ser adaptada a los requisitos demandados por una aplicación de gestión de aire acondicionado, estableciendo conjuntos difusos y reglas de funcionamiento sobre las temperaturas que puedan ser demandadas.
+--
+
+
